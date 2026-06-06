@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EigenVerse - Chapter 06</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f4f8fc;color:#222;line-height:1.7;margin:0}
+header{background:linear-gradient(135deg,#0d47a1,#42a5f5);color:white;padding:60px 20px;text-align:center}
+.container{max-width:1100px;margin:auto;padding:20px}
+.card{background:white;padding:25px;border-radius:15px;box-shadow:0 2px 8px rgba(0,0,0,.1);margin:20px 0}
+h2{color:#0d47a1}
+pre{background:#eef5ff;padding:15px;border-radius:10px;overflow:auto}
+img{max-width:100%;display:block;margin:auto}
+</style>
+</head>
+<body>
+<header>
+<h1>EigenVerse</h1>
+<h3>Chapter 06: Eigenvalues and Eigenvectors</h3>
+<p>Complete Notes, Concepts and Solved Examples</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Introduction</h2>
+<p>Eigenvalues and Eigenvectors are among the most important concepts in Linear Algebra. When a matrix transforms vectors, most vectors change both magnitude and direction. However, some special vectors maintain their direction after transformation. These vectors are called Eigenvectors, and the amount by which they are stretched or compressed is called the Eigenvalue.</p>
+</div>
+
+<div class="card">
+<h2>Fundamental Equation</h2>
+<h3 style="text-align:center">Av = λv</h3>
+<p>Here A is a square matrix, v is an eigenvector and λ is an eigenvalue.</p>
+</div>
+
+<div class="card">
+<h2>Finding Eigenvalues and Eigenvectors</h2>
+<pre>
+A = [3 1
+     0 2]
+
+det(A-λI)=0
+
+(3-λ)(2-λ)=0
+
+λ₁=3 , λ₂=2
+
+Eigenvector for λ=3:
+
+[1
+ 0]
+
+Eigenvector for λ=2:
+
+[ 1
+ -1]
+</pre>
+</div>
+
+<div class="card">
+<h2>Diagonalization</h2>
+<p>Diagonalization transforms a matrix into a diagonal matrix using eigenvalues and eigenvectors.</p>
+<h3 style="text-align:center">A = PDP⁻¹</h3>
+<pre>
+A = [4 2
+     1 3]
+
+Eigenvalues:
+λ₁=5, λ₂=2
+
+Eigenvectors:
+
+v₁=[2,1]
+
+v₂=[1,-1]
+
+P=[2  1
+   1 -1]
+
+D=[5 0
+   0 2]
+</pre>
+</div>
+
+<div class="card">
+<h2>Power Method</h2>
+<p>The Power Method is used to find the dominant eigenvalue and eigenvector.</p>
+<pre>
+A=[2 1
+   1 2]
+
+x₀=[1
+    1]
+
+x₁=Ax₀=[3
+         3]
+
+Dominant Eigenvalue = 3
+Dominant Eigenvector = [1 1]ᵀ
+</pre>
+</div>
+
+<div class="card">
+<h2>Algebraic and Geometric Multiplicity</h2>
+<p><b>Algebraic Multiplicity:</b> Number of times an eigenvalue appears as a root of the characteristic equation.</p>
+<p><b>Geometric Multiplicity:</b> Number of linearly independent eigenvectors associated with an eigenvalue.</p>
+<p>If GM = AM, the matrix is diagonalizable. If GM &lt; AM, the matrix is defective.</p>
+</div>
+
+<div class="card">
+<h2>Applications</h2>
+<ul>
+<li>Machine Learning</li>
+<li>Principal Component Analysis (PCA)</li>
+<li>Google PageRank</li>
+<li>Computer Vision</li>
+<li>Robotics</li>
+<li>Recommendation Systems</li>
+</ul>
+</div>
+
+</div>
+</body>
+</html>
